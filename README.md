@@ -10,7 +10,7 @@ I have an academic background in Accounting and Systems Analysis and Development
 
 Backend: Java, Spring Boot, Spring Web, Spring Data JPA
 
-Databases: PostgreSQL, SQL, H2
+Databases: SQL, H2
 
 ORM: Hibernate
 
