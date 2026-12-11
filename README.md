@@ -20,7 +20,7 @@ Concepts: REST APIs, Object-Oriented Programming (OOP)
 
 🚀 Featured Projects
 
-Product Catalog API — REST API for product management using Java, Spring Boot and PostgreSQL.
+Product Catalog API — REST API for product management using Java, Spring Boot.
 
 Ninjas Registration — Ninja registration and management application built with Java and Spring Boot.
 
